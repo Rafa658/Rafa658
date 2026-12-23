@@ -19,6 +19,7 @@ I currently work at **INSIDER Store**, Brazil's leading online apparel retailer.
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=database&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
@@ -32,6 +33,8 @@ I currently work at **INSIDER Store**, Brazil's leading online apparel retailer.
 ## Career highlights
 
 💰 Led cost-reduction initiatives at Insider Store that delivered approximately **USD 4,000/month in Looker dashboard optimizations** and **USD 1,200/month in dbt pipeline efficiencies**.
+
+⚡ Cut **GitHub Actions CI runtime by 54%** by removing inefficient code and applying targeted caching strategies, giving engineers faster feedback on every change.
 
 📊 Conducted cultural-fit analysis across hiring and turnover trends at **iFood**, Brazil's largest tech company, driving strategic discussions with HR leadership.
 
@@ -68,6 +71,8 @@ Terraform infrastructure for a secure serverless API on Google Cloud. It provisi
 </a>
 
 [**dbt Certified Developer**](https://credentials.getdbt.com/6667819c-b898-4555-ad3a-5aff1d7a4d16#acc.iAJEdZIh), issued September 1st, 2026
+
+[**SnowPro Core Certification**](https://achieve.snowflake.com/fb6a2604-d3d6-43b0-92d6-631be2356edc#acc.uIwQJmNd), issued December 23rd, 2026
 
 ## Languages & education
 
