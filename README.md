@@ -66,13 +66,28 @@ Terraform infrastructure for a secure serverless API on Google Cloud. It provisi
 
 ## Certifications
 
-<a href="https://credentials.getdbt.com/" aria-label="dbt Certified Developer credential">
-  <img src="./dbt_badge.png" alt="dbt Certified Developer badge" width="160">
-</a>
-
-[**dbt Certified Developer**](https://credentials.getdbt.com/6667819c-b898-4555-ad3a-5aff1d7a4d16#acc.iAJEdZIh), issued September 1st, 2026
-
-[**SnowPro Core Certification**](https://achieve.snowflake.com/fb6a2604-d3d6-43b0-92d6-631be2356edc#acc.uIwQJmNd), issued December 23rd, 2026
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://credentials.getdbt.com/" aria-label="dbt Certified Developer credential">
+        <img src="./dbt_badge.png" alt="dbt Certified Developer badge" width="160">
+      </a>
+      <br>
+      <a href="https://credentials.getdbt.com/6667819c-b898-4555-ad3a-5aff1d7a4d16#acc.iAJEdZIh"><strong>dbt Certified Developer</strong></a>
+      <br>
+      Issued September 1st, 2026
+    </td>
+    <td align="center">
+      <a href="https://achieve.snowflake.com/fb6a2604-d3d6-43b0-92d6-631be2356edc#acc.uIwQJmNd" aria-label="SnowPro Core Certification credential">
+        <img src="./snowpro_core_badge.png" alt="SnowPro Core Certification badge" width="160">
+      </a>
+      <br>
+      <a href="https://achieve.snowflake.com/fb6a2604-d3d6-43b0-92d6-631be2356edc#acc.uIwQJmNd"><strong>SnowPro Core Certification</strong></a>
+      <br>
+      Issued December 23rd, 2026
+    </td>
+  </tr>
+</table>
 
 ## Languages & education
 
