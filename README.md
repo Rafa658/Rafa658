@@ -79,7 +79,7 @@ Terraform infrastructure for a secure serverless API on Google Cloud. It provisi
     </td>
     <td align="center">
       <a href="https://achieve.snowflake.com/fb6a2604-d3d6-43b0-92d6-631be2356edc#acc.uIwQJmNd" aria-label="SnowPro Core Certification credential">
-        <img src="./snowpro_core_badge.png" alt="SnowPro Core Certification badge" width="160">
+        <img src="./snowflake_badge.png" alt="SnowPro Core Certification badge" width="160">
       </a>
       <br>
       <a href="https://achieve.snowflake.com/fb6a2604-d3d6-43b0-92d6-631be2356edc#acc.uIwQJmNd"><strong>SnowPro Core Certification</strong></a>
